@@ -1,0 +1,12 @@
+package com.firstdemo.foodapp.repository;
+
+import com.firstdemo.foodapp.entity.Orders;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.List;
+
+public interface OrderRepository extends JpaRepository<Orders, Long> {
+
+    List<Orders> findByUserId(Long userId);
+
+    List<Orders> findByStatus(String status);
+}
