@@ -54,7 +54,7 @@ A full-stack food ordering web application inspired by Zomato, built using **Jav
 ## 📂 Project Structure
 
 ```text
-Mini-Zomato/
+Foodinad/
 │
 ├── foodapp/
 │   ├── src/
@@ -82,7 +82,7 @@ Mini-Zomato/
 
 ```bash
 git clone https://github.com/Gokulg-037/Mini-Zomato-Food-Ordering-App.git
-cd Mini-Zomato-Food-Ordering-App
+cd Foodinad-Food-Ordering-App
 ```
 
 ### 2. Configure MySQL
