@@ -81,7 +81,7 @@ Foodinad/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Gokulg-037/Mini-Zomato-Food-Ordering-App.git
+git clone https://github.com/Gokulg-037/Foodinad--Food-Ordering-Application.git
 cd Foodinad-Food-Ordering-App
 ```
 
