@@ -1,4 +1,4 @@
-# 🍔 Mini-Zomato – Food Ordering Application
+# 🍔 Foodinad - Food Ordering Application
 
 A full-stack food ordering web application inspired by Zomato, built using **Java Spring Boot, React, and MySQL**. The application allows users to explore restaurants, browse menus, manage carts, and place food orders. It also provides an admin dashboard for managing restaurants, food items, and customer orders.
 
